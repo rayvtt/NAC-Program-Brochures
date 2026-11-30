@@ -603,7 +603,7 @@ src="https://www.facebook.com/tr?id=38882033478076563&amp;ev=PageView&amp;noscri
   <div class="hero-i">
     <div class="badge"><span>🛂</span><span id="bdg">Dành cho nhà đầu tư Việt Nam</span></div>
     <h1 id="h1">Chỉ Số Chương Trình<br><em>Định Cư Toàn Cầu</em></h1>
-    <p class="hero-p" id="hp">So sánh 16 chương trình định cư quốc tế hàng đầu theo tiêu chí của gia đình Việt Nam. Chọn KPI quan trọng với bạn — bảng xếp hạng tự động cập nhật theo lựa chọn.</p>
+    <p class="hero-p" id="hp">So sánh 21 chương trình định cư quốc tế hàng đầu theo tiêu chí của gia đình Việt Nam. Chọn KPI quan trọng với bạn — bảng xếp hạng tự động cập nhật theo lựa chọn.</p>
     <div class="stats">
       <div><div class="snum">21</div><div class="slbl" data-vi="Chương trình" data-en="Programs">Chương trình</div></div>
       <div><div class="snum">12</div><div class="slbl" data-vi="Tiêu chí" data-en="Criteria">Tiêu chí</div></div>
@@ -639,7 +639,7 @@ src="https://www.facebook.com/tr?id=38882033478076563&amp;ev=PageView&amp;noscri
 
 <div class="twrap">
   <div class="tmeta">
-    <div class="tmeta-t"><strong id="shn">16</strong> <span data-vi="chương trình" data-en="programs">chương trình</span></div>
+    <div class="tmeta-t"><strong id="shn">21</strong> <span data-vi="chương trình" data-en="programs">chương trình</span></div>
     <select class="ssel" id="ssel" >
       <option value="score">Xếp theo điểm</option>
       <option value="invest">Vốn thấp nhất</option>
@@ -924,7 +924,7 @@ function setLang(l){
   document.querySelectorAll('[data-vi]').forEach(e=>e.textContent=l==='vi'?e.dataset.vi:e.dataset.en);
   document.getElementById('bdg').textContent=l==='vi'?'Dành cho nhà đầu tư Việt Nam':'For Vietnamese Investors';
   document.getElementById('h1').innerHTML=l==='vi'?'Chỉ Số Chương Trình<br><em>Định Cư Toàn Cầu</em>':'Global Residence<br><em>Program Index</em>';
-  document.getElementById('hp').textContent=l==='vi'?'So sánh 16 chương trình định cư quốc tế hàng đầu theo tiêu chí của gia đình Việt Nam. Chọn KPI quan trọng — bảng xếp hạng tự động cập nhật.':'Compare 16 top global residence & citizenship programs by criteria that matter to Vietnamese families. Select your KPIs — rankings update live.';
+  document.getElementById('hp').textContent=l==='vi'?'So sánh '+P.length+' chương trình định cư quốc tế hàng đầu theo tiêu chí của gia đình Việt Nam. Chọn KPI quan trọng — bảng xếp hạng tự động cập nhật.':'Compare '+P.length+' top global residence & citizenship programs by criteria that matter to Vietnamese families. Select your KPIs — rankings update live.';
   document.getElementById('kpiTitle').textContent=l==='vi'?'⚖️ Chọn tiêu chí quan trọng với gia đình bạn':'⚖️ Select criteria that matter most to your family';
   document.getElementById('flbl').textContent=l==='vi'?'Lọc:':'Filter:';
   document.getElementById('ctaTop').textContent=l==='vi'?'💬 Tư Vấn Ngay':'💬 Get Advice';
