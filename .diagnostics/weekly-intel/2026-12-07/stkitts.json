@@ -1,0 +1,16 @@
+{
+  "alias": "stkitts",
+  "gathered_at": "2026-12-07T12:52:51.755500+00:00",
+  "days_window": 1,
+  "signal_count": 1,
+  "signals": [
+    {
+      "kind": "date",
+      "matched": "2026",
+      "excerpt": "IMI Daily https://www.imidaily.com/ For Sovereign Individuals and Their Advisors Mon, 07 Dec 2026 09:05:41 +0000 en-US hourly 1 https://www.imidaily.com/wp-content/uploads/2019/06/imi-logo-150x150.png IMI Daily https://www.imidaily.com/…",
+      "source": "IMI Daily (feed)",
+      "url": "https://www.imidaily.com/feed/",
+      "authority": 2
+    }
+  ]
+}
