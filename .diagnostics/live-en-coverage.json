@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:38:02.811065+00:00",
+  "generated_at": "2026-12-18T15:19:35.411746+00:00",
   "source": "live WordPress fetched HTML",
   "reports": [
     {
@@ -109,7 +109,7 @@
       ],
       "vi_array_size": 318,
       "en_array_size": 318,
-      "data_attr_pairs": 24,
+      "data_attr_pairs": 22,
       "notion_en_fields": 30
     },
     {
@@ -164,7 +164,7 @@
       ],
       "vi_array_size": 290,
       "en_array_size": 290,
-      "data_attr_pairs": 25,
+      "data_attr_pairs": 23,
       "notion_en_fields": 28
     },
     {
@@ -215,7 +215,7 @@
       ],
       "vi_array_size": 247,
       "en_array_size": 247,
-      "data_attr_pairs": 264,
+      "data_attr_pairs": 262,
       "notion_en_fields": 29
     },
     {
@@ -268,9 +268,9 @@
           "reason": "no_en_available"
         }
       ],
-      "vi_array_size": 2411,
-      "en_array_size": 2411,
-      "data_attr_pairs": 27,
+      "vi_array_size": 2412,
+      "en_array_size": 2412,
+      "data_attr_pairs": 23,
       "notion_en_fields": 30
     },
     {
@@ -325,7 +325,7 @@
       ],
       "vi_array_size": 309,
       "en_array_size": 309,
-      "data_attr_pairs": 23,
+      "data_attr_pairs": 21,
       "notion_en_fields": 31
     },
     {
@@ -378,9 +378,9 @@
           "reason": "text_drift_vs_notion"
         }
       ],
-      "vi_array_size": 2437,
-      "en_array_size": 2437,
-      "data_attr_pairs": 32,
+      "vi_array_size": 2438,
+      "en_array_size": 2438,
+      "data_attr_pairs": 28,
       "notion_en_fields": 30
     },
     {
@@ -490,7 +490,7 @@
       ],
       "vi_array_size": 400,
       "en_array_size": 400,
-      "data_attr_pairs": 24,
+      "data_attr_pairs": 20,
       "notion_en_fields": 30
     },
     {
@@ -598,9 +598,9 @@
           "reason": "no_en_available"
         }
       ],
-      "vi_array_size": 2428,
-      "en_array_size": 2428,
-      "data_attr_pairs": 23,
+      "vi_array_size": 2429,
+      "en_array_size": 2429,
+      "data_attr_pairs": 21,
       "notion_en_fields": 30
     },
     {
@@ -655,7 +655,7 @@
       ],
       "vi_array_size": 352,
       "en_array_size": 352,
-      "data_attr_pairs": 24,
+      "data_attr_pairs": 22,
       "notion_en_fields": 28
     },
     {
