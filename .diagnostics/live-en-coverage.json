@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:49:18.629240+00:00",
+  "generated_at": "2026-12-19T13:41:32.933708+00:00",
   "source": "live WordPress fetched HTML",
   "reports": [
     {
@@ -268,8 +268,8 @@
           "reason": "no_en_available"
         }
       ],
-      "vi_array_size": 2416,
-      "en_array_size": 2416,
+      "vi_array_size": 2417,
+      "en_array_size": 2417,
       "data_attr_pairs": 27,
       "notion_en_fields": 30
     },
@@ -378,8 +378,8 @@
           "reason": "text_drift_vs_notion"
         }
       ],
-      "vi_array_size": 2442,
-      "en_array_size": 2442,
+      "vi_array_size": 2443,
+      "en_array_size": 2443,
       "data_attr_pairs": 32,
       "notion_en_fields": 30
     },
@@ -598,8 +598,8 @@
           "reason": "no_en_available"
         }
       ],
-      "vi_array_size": 2433,
-      "en_array_size": 2433,
+      "vi_array_size": 2434,
+      "en_array_size": 2434,
       "data_attr_pairs": 23,
       "notion_en_fields": 30
     },
