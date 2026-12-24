@@ -1,0 +1,40 @@
+{
+  "alias": "uk",
+  "gathered_at": "2026-12-24T09:57:28.894768+00:00",
+  "days_window": 1,
+  "signal_count": 4,
+  "signals": [
+    {
+      "kind": "date",
+      "matched": "2026",
+      "excerpt": "…. Enquiry Factsheet Investment Innovative, scaling business Key Benefit The right to live, work, and study in the UK Updated on: 3 December 2026 UK Innovator Founder Visa The Innovator Founder Visa is aimed at those who can demonstrate relevant experience in business and sufficient i…",
+      "source": "Henley · UK",
+      "url": "https://www.henleyglobal.com/residence-investment/united-kingdom",
+      "authority": 2
+    },
+    {
+      "kind": "date",
+      "matched": "2026",
+      "excerpt": "IMI Daily https://www.imidaily.com/ For Sovereign Individuals and Their Advisors Thu, 24 Dec 2026 09:28:27 +0000 en-US hourly 1 https://www.imidaily.com/wp-content/uploads/2019/06/imi-logo-150x150.png IMI Daily https://www.imidaily.com/…",
+      "source": "IMI Daily (feed)",
+      "url": "https://www.imidaily.com/feed/",
+      "authority": 2
+    },
+    {
+      "kind": "date",
+      "matched": "2024",
+      "excerpt": "…3 Email: info@investmentmigration.org Search IMC Website Search for: Search Search Results for UK innovator founder visa Posted on March 6, 2024 March 6, 2024 darioa Articles Unpacking Policy Intentions: A Closer Look at UK Immigration Changes The IM Yearbook sat down with Fragomen’s…",
+      "source": "Investment Migration Council",
+      "url": "https://investmentmigration.org/?s=UK+innovator+founder+visa",
+      "authority": 2
+    },
+    {
+      "kind": "date",
+      "matched": "2024",
+      "excerpt": "…investmentmigration.org Search IMC Website Search for: Search Search Results for UK innovator founder visa Posted on March 6, 2024 March 6, 2024 darioa Articles Unpacking Policy Intentions: A Closer Look at UK Immigration Changes The IM Yearbook sat down with Fragomen’s Nadine Goldfo…",
+      "source": "Investment Migration Council",
+      "url": "https://investmentmigration.org/?s=UK+innovator+founder+visa",
+      "authority": 2
+    }
+  ]
+}
