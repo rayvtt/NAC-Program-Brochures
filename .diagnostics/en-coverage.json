@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:59:02.517385Z",
+  "generated_at": "2026-12-27T00:23:26.145723Z",
   "reports": [
     {
       "alias": "portugal",
@@ -267,8 +267,8 @@
           "reason": "no_en_available"
         }
       ],
-      "vi_array_size": 2450,
-      "en_array_size": 2450,
+      "vi_array_size": 2451,
+      "en_array_size": 2451,
       "data_attr_pairs": 27,
       "notion_en_fields": 30
     },
@@ -377,8 +377,8 @@
           "reason": "text_drift_vs_notion"
         }
       ],
-      "vi_array_size": 2476,
-      "en_array_size": 2476,
+      "vi_array_size": 2477,
+      "en_array_size": 2477,
       "data_attr_pairs": 32,
       "notion_en_fields": 30
     },
@@ -597,8 +597,8 @@
           "reason": "no_en_available"
         }
       ],
-      "vi_array_size": 2467,
-      "en_array_size": 2467,
+      "vi_array_size": 2468,
+      "en_array_size": 2468,
       "data_attr_pairs": 23,
       "notion_en_fields": 30
     },
