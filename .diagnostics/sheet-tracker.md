@@ -1,6 +1,6 @@
 # Brochure status tracker
 
-_Generated: 2026-12-31T07:30:31Z_
+_Generated: 2026-12-31T08:59:33Z_
 
 Paste `sheet-tracker.tsv` into your Google Sheet at **A28:J39** (the "backlink" tab).
 Header lives in row 27 — overwrite from `sheet-tracker-header.tsv` if you want.
